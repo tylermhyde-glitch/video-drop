@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-19-pompeii-last-24-hours",
+  "files": {
+    "main.mp4": {
+      "parts": [
+        "main.mp4.part00"
+      ],
+      "sha256": "80567e533f0ba365c0f964fd2e3e2241b9da078bcf765a1506e2b5aa4061761d",
+      "bytes": 58622647
+    },
+    "short.mp4": {
+      "parts": [
+        "short.mp4.part00"
+      ],
+      "sha256": "aae1ba2f306b0923bf4eddf94b7238b77cb73a4f2c99f2486dc7238ca732e29c",
+      "bytes": 3965567
+    }
+  },
+  "extras": [
+    "captions_en.srt",
+    "captions_short_en.srt",
+    "thumbnail_A.jpg",
+    "thumbnail_B.jpg",
+    "yt_meta.json"
+  ]
+}

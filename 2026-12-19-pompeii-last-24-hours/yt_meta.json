@@ -1,0 +1,50 @@
+{
+ "channel_must_contain": "hyxe",
+ "main": {
+  "title": "Could You Survive the Last 24 Hours of Pompeii?",
+  "description": "It's one o'clock in the afternoon, and the mountain behind your town just exploded. Could you survive the last 24 hours of Pompeii? This is the true story of the eruption of Vesuvius in 79 AD, told hour by hour from the street: the black sky, rocks falling for eighteen hours, collapsing roofs, Pliny the Elder's doomed rescue, the surges at dawn, and the thousands who actually got away.\n\nWould you have left at 2 PM? What would you grab? Tell me in the comments.\n\nChapters\n0:00 The mountain just exploded\n0:41 8 AM: a normal morning\n1:19 Four days of tremors\n1:56 1 PM: the boom\n2:51 2 PM: the sky goes black\n3:17 Decision #1: leave or stay?\n3:58 4 PM: the pumice piles up\n4:19 The roof problem\n4:59 Pliny the Elder sets sail\n5:55 Stabiae: pillows and snoring\n6:24 8 PM: waist deep\n6:54 Your last good chance\n7:10 1 AM: the column collapses\n7:51 Herculaneum\n8:26 The question\n8:45 Pliny wakes up\n9:16 6:30 AM: the wall of grey\n10:11 The real mistake\n10:26 Pliny's last morning\n11:05 Buried\n11:16 Fiorelli's casts\n11:42 Most people survived\n12:50 Could you survive?\n\nSources\n- Eruption of Mount Vesuvius in 79 AD (Wikipedia, with its cited studies): https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD\n- Pliny the Younger, Letters 6.16 and 6.20 to Tacitus\n- Live Science, where Pompeii's survivors went (Steven Tuck's research): https://www.livescience.com/archaeology/romans/where-did-the-survivors-of-pompeii-go\n- IFLScience, hour-by-hour timeline of the eruption study: https://www.iflscience.com\nDramatization of real events, retold for education. The \"you\" character is a stand-in for the viewer; times are approximate and some details are simplified.\n\n#pompeii #couldyousurvive #vesuvius #history #stickfigure",
+  "tags": [
+   "could you survive",
+   "pompeii",
+   "vesuvius",
+   "mount vesuvius",
+   "79 AD",
+   "pompeii eruption",
+   "last day of pompeii",
+   "herculaneum",
+   "pliny the elder",
+   "pliny the younger",
+   "roman history",
+   "ancient rome",
+   "volcano",
+   "pyroclastic surge",
+   "survival",
+   "true survival story",
+   "history explained",
+   "what would you do",
+   "stick figure",
+   "animated history"
+  ],
+  "category_id": "27",
+  "file": "video_long_16x9.mp4",
+  "thumbnail": "thumbnail/thumbnail_A.jpg",
+  "captions": "captions_en.srt"
+ },
+ "short": {
+  "title": "Rocks Are Falling. Don't Go Inside. 🌋 #shorts",
+  "description": "The volcano behind your town just exploded. Your house looks safe. It isn't.\nFull video: Could You Survive the Last 24 Hours of Pompeii?\n#shorts #pompeii #vesuvius",
+  "tags": [
+   "pompeii",
+   "vesuvius",
+   "volcano",
+   "survival",
+   "history",
+   "would you survive",
+   "shorts"
+  ],
+  "category_id": "27",
+  "file": "short_9x16.mp4",
+  "captions": "short/captions_short_en.srt",
+  "thumbnail": "thumbnail/thumbnail_A_vertical.jpg"
+ }
+}
